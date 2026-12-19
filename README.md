@@ -41,7 +41,7 @@ unless the `std` feature asks.
 cargo add t2t --features std
 ```
 
-t2t builds with Rust 1.98 or later, on Linux and macOS, on `aarch64` and
+t2t builds with Rust 1.100 or later, on Linux and macOS, on `aarch64` and
 `x86_64`; the values and the CPU's counter build without `std` too.
 
 ## Quick Start

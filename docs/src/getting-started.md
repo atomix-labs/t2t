@@ -8,7 +8,7 @@ cargo add t2t --features std
 
 The values, the CPU's counter and the manual clocks need no feature, and build
 without `std`; the operating system's clocks need `std`, on 64-bit Linux or
-macOS. t2t builds on stable Rust 1.98 or later.
+macOS. t2t builds on stable Rust 1.100 or later.
 [Platforms and Features](platforms-and-features.md) lists every feature and what
 it adds.
 

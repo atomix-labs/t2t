@@ -64,10 +64,10 @@ add`, as `cargo add t2t --features std,serde`.
 
 ## Rust Version
 
-Every crate builds on stable Rust 1.98 or later, the workspace's `rust-version`,
-and uses no nightly feature. The repository pins a nightly toolchain for
-rustfmt's and the lints' nightly options alone, and `just check-rust-msrv`
-builds every crate on 1.98.
+Every crate builds on stable Rust 1.100 or later, the workspace's
+`rust-version`, and uses no nightly feature. The repository pins a nightly
+toolchain for rustfmt's and the lints' nightly options alone, and `just
+check-rust-msrv` builds every crate on 1.100.
 
 ## What CI Checks
 
