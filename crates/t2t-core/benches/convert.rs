@@ -12,7 +12,7 @@ use core::hint::black_box;
 
 use divan::counter::ItemsCount;
 use divan::{Bencher, bench, main as run_benches};
-use proptest::prelude::RngCore as _;
+use proptest::prelude::Rng as _;
 use proptest::test_runner::{RngAlgorithm, TestRng};
 use t2t_core::{TickRate, Tickdelta, Timedelta, Timestamp, UtcDateTime};
 

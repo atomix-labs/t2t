@@ -2,6 +2,10 @@
 yanked       = "deny"
 unmaintained = "all"
 
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained; nothing builds on it but `chrono-04`, which integrates it for chrono's users beside `jiff-02` and `time-03`, the alternatives the advisory names" },
+]
+
 [bans]
 multiple-versions    = "deny"
 wildcards            = "deny"
@@ -31,6 +35,7 @@ deny = [
 
 skip = [
     { crate = "syn@2", reason = "derive_more, and zerocopy behind `zerocopy-08`, are still on syn 2; ref-cast, which schemars brings behind `schemars`, is on syn 3" },
+    { crate = "windows-link@0.2", reason = "windows-sys 0.61, under loom's generator, tempfile and proptest, is on windows-link 0.2, and generator's windows-core 0.100 on 0.100; out once a windows-sys release on windows-link 0.100 replaces 0.61" },
 ]
 
 [licenses]
