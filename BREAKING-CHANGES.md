@@ -10,6 +10,7 @@ must act on.
 
 - [v0.2.0](#v020)
   - [The `zerocopy` feature is `zerocopy-08`](#the-zerocopy-feature-is-zerocopy-08)
+  - [The minimum Rust is 1.100](#the-minimum-rust-is-1100)
 
 ## V0.2.0
 
@@ -29,3 +30,12 @@ t2t = { version = "0.2.0", features = ["zerocopy-08"] }
 
 A feature of your own that forwards to it forwards to the new name: `zerocopy =
 ["t2t/zerocopy"]` becomes `zerocopy = ["t2t/zerocopy-08"]`.
+
+### The Minimum Rust Is 1.100
+
+**What changed.** Every crate declares `rust-version = "1.100"`, up from 1.98.
+Cargo reads the workspace's `[lints.cargo]` from 1.100 on; 1.98 ignores it, with
+a warning on every build.
+
+**What to do.** Build with Rust 1.100 or later to take t2t 0.2. A project on an
+older Rust keeps its `t2t = "0.1"` requirement, which never takes 0.2.

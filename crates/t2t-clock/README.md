@@ -12,7 +12,7 @@ of `t2t-core` whose type names its timeline. [`t2t`][t2t] holds both.
 cargo add t2t-clock --features std
 ```
 
-`t2t-clock` builds with Rust 1.98 or later. The operating system's clocks need
+`t2t-clock` builds with Rust 1.100 or later. The operating system's clocks need
 `std`, on 64-bit Linux or macOS; the CPU's counter and the manual clocks build
 without it.
 

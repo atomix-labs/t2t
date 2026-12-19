@@ -13,7 +13,7 @@ in `t2t-clock`, and [`t2t`][t2t] holds both.
 cargo add t2t-core
 ```
 
-`t2t-core` builds with Rust 1.98 or later, with or without `std`.
+`t2t-core` builds with Rust 1.100 or later, with or without `std`.
 
 ## Quick Start
 
